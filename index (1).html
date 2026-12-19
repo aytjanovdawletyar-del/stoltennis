@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Stol tennis</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud">
+  <div id="board">
+    <div class="side"><small>Siz</small><span id="s0">0</span></div>
+    <i>:</i>
+    <div class="side"><small id="foe">Bot</small><span id="s1">0</span></div>
+  </div>
+  <button id="pause" aria-label="To‘xtatish">❚❚</button>
+</div>
+<div id="msg"></div>
+<div id="hint">Barmoqni suring — raketka ergashadi</div>
+
+<div id="ov">
+  <div class="card">
+    <h2 id="ovTitle">To‘xtatildi</h2>
+    <p id="ovSub"></p>
+    <button id="resume" class="btn">Davom etish</button>
+    <button id="restart" class="btn alt">Boshidan boshlash</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="physics.js"></script>
+<script src="ai.js"></script>
+<script src="game.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
